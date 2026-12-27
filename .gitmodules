@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/kardinal-eros/kardinal-eros.r-universe.dev
 	branch = HEAD
+[submodule "vegsoup"]
+	path = vegsoup
+	url = https://github.com/kardinal-eros/vegsoup
+	subdir = pkg
